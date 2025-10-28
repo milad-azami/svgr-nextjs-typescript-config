@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "icons:gen": "node scripts/generate-icons.mjs",
+    "icons:build": "node scripts/generate-icons.mjs",
     "prebuild": "npm run icons:gen",
     "postinstall": "npm run icons:build || true",
     "dev": "next dev --turbopack",
